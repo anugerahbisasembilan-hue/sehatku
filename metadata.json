@@ -1,0 +1,6 @@
+{
+  "name": "Sehatku Klaten",
+  "description": "Aplikasi edukasi thibunnabawi, jadwal bhakti sosial, dan checklist kebiasaan sehat harian untuk jamaah pengajian Ahad pagi Klaten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
